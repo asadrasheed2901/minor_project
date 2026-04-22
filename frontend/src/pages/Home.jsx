@@ -80,7 +80,7 @@ export default function Home() {
             color: 'white',
             letterSpacing: '-0.5px'
           }}>
-            SkinSense AI
+            Your Skin Buddy
           </span>
         </div>
 
@@ -97,8 +97,8 @@ export default function Home() {
             fontWeight: 500,
             transition: 'opacity 0.3s'
           }}
-          onMouseOver={(e) => e.currentTarget.style.opacity = '0.8'}
-          onMouseOut={(e) => e.currentTarget.style.opacity = '1'}
+            onMouseOver={(e) => e.currentTarget.style.opacity = '0.8'}
+            onMouseOut={(e) => e.currentTarget.style.opacity = '1'}
           >
             Features
           </a>
@@ -109,8 +109,8 @@ export default function Home() {
             fontWeight: 500,
             transition: 'opacity 0.3s'
           }}
-          onMouseOver={(e) => e.currentTarget.style.opacity = '0.8'}
-          onMouseOut={(e) => e.currentTarget.style.opacity = '1'}
+            onMouseOver={(e) => e.currentTarget.style.opacity = '0.8'}
+            onMouseOut={(e) => e.currentTarget.style.opacity = '1'}
           >
             How It Works
           </a>
@@ -121,8 +121,8 @@ export default function Home() {
             fontWeight: 500,
             transition: 'opacity 0.3s'
           }}
-          onMouseOver={(e) => e.currentTarget.style.opacity = '0.8'}
-          onMouseOut={(e) => e.currentTarget.style.opacity = '1'}
+            onMouseOver={(e) => e.currentTarget.style.opacity = '0.8'}
+            onMouseOut={(e) => e.currentTarget.style.opacity = '1'}
           >
             About
           </a>
@@ -283,7 +283,7 @@ export default function Home() {
           lineHeight: 1.6,
           animation: 'fadeInUp 1s ease-out'
         }}>
-          Upload a selfie and get instant AI-powered skin analysis with personalized 
+          Upload a selfie and get instant AI-powered skin analysis with personalized
           care routines, diet plans, and product recommendations—all in 30 seconds.
         </p>
 
